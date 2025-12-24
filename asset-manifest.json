@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Even-Odd-App/static/css/main.1368f5e4.css",
+    "main.js": "/Even-Odd-App/static/js/main.d545e914.js",
+    "static/js/453.4e17612c.chunk.js": "/Even-Odd-App/static/js/453.4e17612c.chunk.js",
+    "index.html": "/Even-Odd-App/index.html",
+    "main.1368f5e4.css.map": "/Even-Odd-App/static/css/main.1368f5e4.css.map",
+    "main.d545e914.js.map": "/Even-Odd-App/static/js/main.d545e914.js.map",
+    "453.4e17612c.chunk.js.map": "/Even-Odd-App/static/js/453.4e17612c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1368f5e4.css",
+    "static/js/main.d545e914.js"
+  ]
+}
